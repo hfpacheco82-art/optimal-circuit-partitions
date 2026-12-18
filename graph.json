@@ -1,0 +1,1733 @@
+{
+  "AM11V97ActualRank": [
+    "AM11V97Lift",
+    "AM11V97Spectrum"
+  ],
+  "AM11V97Assembly": [
+    "AM11V97Layouts",
+    "AM11V97Spectrum",
+    "M08V88BuildSelect"
+  ],
+  "AM11V97Attainment": [
+    "AM11V97QuotientEdges",
+    "AM11V97Path",
+    "AM11V97Witness",
+    "AM11V97ActualRank"
+  ],
+  "AM11V97Cost": [
+    "AM11V97Leaf",
+    "M08V88GraphCount"
+  ],
+  "AM11V97Cycle": [
+    "M08V88Graph"
+  ],
+  "AM11V97DiamondLeaf": [
+    "AM11V97Cycle"
+  ],
+  "AM11V97Effect": [
+    "AM11V97Reads"
+  ],
+  "AM11V97Glue": [
+    "M08V88GraphSplit"
+  ],
+  "AM11V97Layouts": [
+    "AM11V97Ring",
+    "AM11V97DiamondLeaf",
+    "AM11V97Glue"
+  ],
+  "AM11V97Leaf": [
+    "M08V88GraphSplit",
+    "CP07V97GraphCosts"
+  ],
+  "AM11V97LeafCount": [
+    "AM11V97Cost"
+  ],
+  "AM11V97Lift": [
+    "CP07V97Balanced",
+    "CP07V97Incidence",
+    "CP07V95ModRank",
+    "CP07V96Cooperation"
+  ],
+  "AM11V97Network": [
+    "M08V87BipolarLabels",
+    "AM11V97Assembly"
+  ],
+  "AM11V97Overlap": [
+    "M08V88BuildRows",
+    "M08V88BuildPrice",
+    "CP07V97Incidence"
+  ],
+  "AM11V97Path": [
+    "AM11V97Assembly"
+  ],
+  "AM11V97Quotient": [
+    "AM11V97Cost",
+    "AM11V97Glue"
+  ],
+  "AM11V97QuotientEdges": [
+    "AM11V97Quotient",
+    "AM11V97LeafCount"
+  ],
+  "AM11V97Reads": [
+    "AM11V97Spectrum"
+  ],
+  "AM11V97Ring": [
+    "AM11V97Cycle"
+  ],
+  "AM11V97Selector": [
+    "AM11V97Network",
+    "AM11V97StandardWitness",
+    "M08V88CubeNetwork"
+  ],
+  "AM11V97Spectrum": [
+    "AM11V97Overlap"
+  ],
+  "AM11V97StandardCost": [
+    "AM11V97StandardTree",
+    "AM11V97Attainment"
+  ],
+  "AM11V97StandardSelector": [
+    "AM11V97Selector"
+  ],
+  "AM11V97StandardTree": [
+    "AM11V97Layouts"
+  ],
+  "AM11V97StandardWitness": [
+    "AM11V97StandardTree",
+    "AM11V97QuotientEdges",
+    "AM11V97Witness",
+    "AM11V97Effect"
+  ],
+  "AM11V97Witness": [
+    "AM11V97Assembly"
+  ],
+  "AM11V98MarkerCounts": [
+    "AM11V98OverlapMarkers"
+  ],
+  "AM11V98MetricBridge": [
+    "CP07V98Metric",
+    "CP07V96ExactSpectrum"
+  ],
+  "AM11V98OverlapAnchors": [
+    "AM11V98Restricted",
+    "CP07V96Incidence"
+  ],
+  "AM11V98OverlapClassify": [
+    "AM11V98OverlapMarkers"
+  ],
+  "AM11V98OverlapCounts": [
+    "CP07V96ExactSpectrum",
+    "CP07V98Switch"
+  ],
+  "AM11V98OverlapMarkers": [
+    "AM11V98OverlapReach"
+  ],
+  "AM11V98OverlapReach": [
+    "AM11V98OverlapAnchors",
+    "AM11V98RegionCount"
+  ],
+  "AM11V98PhysicalDistance": [
+    "AM11V98OverlapClassify",
+    "AM11V98OverlapCounts",
+    "AM11V98PhysicalOpen",
+    "CP07V98Transport",
+    "AM11V98MarkerCounts"
+  ],
+  "AM11V98PhysicalFinal": [
+    "AM11V98PhysicalDistance"
+  ],
+  "AM11V98PhysicalOpen": [
+    "AM11V98MetricBridge",
+    "AM11V98OverlapAnchors",
+    "M08V88BuildRows"
+  ],
+  "AM11V98RegionCount": [
+    "M08V88GraphCount"
+  ],
+  "AM11V98Restricted": [
+    "M08V88BuildRead"
+  ],
+  "AM11V99Localize": [
+    "AM11V99Open"
+  ],
+  "AM11V99Obstructions": [
+    "AM11V99Localize",
+    "WB03PhysicalPack",
+    "WB03SinglePartition"
+  ],
+  "AM11V99Open": [
+    "CP07V98Switch",
+    "CP07V99CoverLift"
+  ],
+  "AM11V99Radius": [
+    "AM11V99Obstructions",
+    "AM11V98OverlapCounts",
+    "AM11V98MetricBridge"
+  ],
+  "AM13AbstractColour": [
+    "AM13Colour",
+    "AM13Kernel"
+  ],
+  "AM13ArticleMain": [
+    "AM13ColourMain",
+    "AM13Reindex"
+  ],
+  "AM13ArticleSpectrum": [
+    "AM13ArticleMain",
+    "AM13Equil",
+    "AM13PassParity"
+  ],
+  "AM13Attain": [
+    "AM13LiteralLP",
+    "AM11V99Localize"
+  ],
+  "AM13BoundedLift": [
+    "AM11V97Attainment",
+    "AM11V97Effect"
+  ],
+  "AM13Colour": [
+    "M05V70Rows"
+  ],
+  "AM13ColourLocalize": [
+    "AM13ColourPhysical",
+    "AM11V99Localize"
+  ],
+  "AM13ColourMain": [
+    "AM13ColourLocalize",
+    "AM11V99Radius"
+  ],
+  "AM13ColourPhysical": [
+    "AM13Colour",
+    "CP07V99CoverLift",
+    "CP07V99Boundary",
+    "M05V70Conservation"
+  ],
+  "AM13CompressionCatalogue": [
+    "AM13Reindex",
+    "CP07V99Singleton"
+  ],
+  "AM13Cube": [
+    "AM11V98PhysicalFinal"
+  ],
+  "AM13CubeCoordinates": [
+    "AM13Cube"
+  ],
+  "AM13Equil": [
+    "CP07V98Switch"
+  ],
+  "AM13FullRank": [
+    "AM13SelectedFamily",
+    "AM11V97Spectrum"
+  ],
+  "AM13Geometry": [
+    "AM13SplitTree",
+    "AM11V98PhysicalFinal"
+  ],
+  "AM13Grid": [
+    "M08V88LiteralRows",
+    "AM11V98MetricBridge"
+  ],
+  "AM13IncidenceFibres": [
+    "CP07V96Incidence"
+  ],
+  "AM13Kernel": [],
+  "AM13KernelBridge": [
+    "AM13KernelLinear",
+    "CP07V99Obstruction"
+  ],
+  "AM13KernelLinear": [
+    "AM13Kernel"
+  ],
+  "AM13LiteralLP": [
+    "AM13TerminalLP",
+    "AM11V99Open",
+    "M08V88LiteralRows"
+  ],
+  "AM13ObservationReindex": [
+    "AM13Reindex",
+    "CP07V98Metric"
+  ],
+  "AM13OptimumReindex": [
+    "AM13ObservationReindex",
+    "AM13SelectedFamily"
+  ],
+  "AM13PassParity": [
+    "CP07V96ExactSpectrum"
+  ],
+  "AM13PathOptimum": [
+    "AM13PrescribedOptima"
+  ],
+  "AM13PhysicalCompression": [
+    "AM13CompressionCatalogue",
+    "AM13KernelLinear",
+    "AM13KernelBridge"
+  ],
+  "AM13PhysicalLocalize": [
+    "AM13ArticleMain",
+    "AM13ArticleSpectrum"
+  ],
+  "AM13PrescribedFull": [
+    "AM13FullRank"
+  ],
+  "AM13PrescribedOptima": [
+    "AM13SelectedFamily"
+  ],
+  "AM13Reindex": [
+    "AM13Attain"
+  ],
+  "AM13SelectedFamily": [
+    "AM13SplitOptimum"
+  ],
+  "AM13SplitBridge": [
+    "AM13SplitLP",
+    "AM13Reindex"
+  ],
+  "AM13SplitLP": [
+    "AM13SplitTree",
+    "AM11V98PhysicalFinal",
+    "M08V88BuildSelect"
+  ],
+  "AM13SplitOptimum": [
+    "AM13SplitBridge",
+    "AM13Geometry",
+    "AM13Tree",
+    "AM11V97StandardSelector"
+  ],
+  "AM13SplitTree": [
+    "AM11V98PhysicalFinal"
+  ],
+  "AM13TerminalLP": [
+    "M08V87BipolarLabels",
+    "M08V87MaskEncoding"
+  ],
+  "AM13Tree": [
+    "AM11V97StandardWitness",
+    "AM11V97StandardCost",
+    "AM11V97Path"
+  ],
+  "CP05Walsh": [
+    "Walsh"
+  ],
+  "CP05Witness146Read": [],
+  "CP07V95ModRank": [
+    "CP05Witness146Read"
+  ],
+  "CP07V96Component": [
+    "CP07V96Overlap"
+  ],
+  "CP07V96Cooperation": [
+    "CP07V96Incidence"
+  ],
+  "CP07V96ExactSpectrum": [
+    "CP07V96Component"
+  ],
+  "CP07V96GlobalSpectrum": [
+    "CP07V96Spectrum"
+  ],
+  "CP07V96Incidence": [],
+  "CP07V96Overlap": [
+    "CP07V96GlobalSpectrum"
+  ],
+  "CP07V96Spectrum": [
+    "CP07V96Incidence"
+  ],
+  "CP07V97Balanced": [
+    "CP07V97Spectrum"
+  ],
+  "CP07V97GraphCosts": [
+    "CP07V97Spectrum"
+  ],
+  "CP07V97Incidence": [
+    "CP07V96Incidence",
+    "CP07V97Spectrum"
+  ],
+  "CP07V97Spectrum": [
+    "CP05Walsh"
+  ],
+  "CP07V98Metric": [
+    "CP05Walsh"
+  ],
+  "CP07V98Switch": [
+    "M08V88LiteralRows",
+    "CP07V96Incidence"
+  ],
+  "CP07V98Transport": [
+    "CP07V97Spectrum"
+  ],
+  "CP07V99AcceptEncoding": [
+    "CP07V99ConnectivityEncoding",
+    "CP07V99ComponentEncoding"
+  ],
+  "CP07V99Boundary": [
+    "CP07V99Dimension"
+  ],
+  "CP07V99Census": [
+    "CP07V99Boundary"
+  ],
+  "CP07V99Check": [
+    "CP07V99Check0",
+    "CP07V99Check1",
+    "CP07V99Check2",
+    "CP07V99Check3",
+    "CP07V99Check4",
+    "CP07V99Check5",
+    "CP07V99Check6",
+    "CP07V99Check7"
+  ],
+  "CP07V99Check0": [
+    "CP07V99Frames"
+  ],
+  "CP07V99Check1": [
+    "CP07V99Frames"
+  ],
+  "CP07V99Check2": [
+    "CP07V99Frames"
+  ],
+  "CP07V99Check3": [
+    "CP07V99Frames"
+  ],
+  "CP07V99Check4": [
+    "CP07V99Frames"
+  ],
+  "CP07V99Check5": [
+    "CP07V99Frames"
+  ],
+  "CP07V99Check6": [
+    "CP07V99Frames"
+  ],
+  "CP07V99Check7": [
+    "CP07V99Frames"
+  ],
+  "CP07V99ComponentEncoding": [
+    "CP07V99Sorted"
+  ],
+  "CP07V99Compression": [
+    "M06BridgeSyndrome"
+  ],
+  "CP07V99ConnectivityEncoding": [
+    "CP07V99Cross"
+  ],
+  "CP07V99CoverLift": [
+    "CP07V99Compression"
+  ],
+  "CP07V99Cross": [
+    "CP07V99Finite",
+    "CP07V99Compression"
+  ],
+  "CP07V99Dimension": [
+    "CP07V99Compression"
+  ],
+  "CP07V99Finite": [],
+  "CP07V99Frames": [
+    "CP07V99Finite"
+  ],
+  "CP07V99GraphEncoding": [
+    "CP07V99AcceptEncoding"
+  ],
+  "CP07V99InternalEncoding": [
+    "CP07V99GraphEncoding"
+  ],
+  "CP07V99LocalEncoding": [
+    "CP07V99Dimension",
+    "CP07V99Finite"
+  ],
+  "CP07V99Obstruction": [
+    "CP07V99Check",
+    "CP07V99Cross"
+  ],
+  "CP07V99PackEncoding": [
+    "CP07V99CoverLift",
+    "CP07V99Obstruction"
+  ],
+  "CP07V99Singleton": [
+    "CP07V99Boundary"
+  ],
+  "CP07V99SlotBits": [
+    "CP07V99Cross"
+  ],
+  "CP07V99Sorted": [
+    "CP07V99Triples"
+  ],
+  "CP07V99Triples": [
+    "CP07V99Census",
+    "CP07V99Cross"
+  ],
+  "M04TopoNetwork": [
+    "M04TopoRates",
+    "V57Boundary"
+  ],
+  "M04TopoPrune": [
+    "M04TopoNetwork"
+  ],
+  "M04TopoRates": [],
+  "M04TopoSmall": [
+    "M04TopoNetwork"
+  ],
+  "M04V58ClosedDiamond": [
+    "V57Catalogue"
+  ],
+  "M04V62OddPartition": [],
+  "M04V63Local": [],
+  "M04V64Budget": [
+    "M04V64Candidate"
+  ],
+  "M04V64Candidate": [],
+  "M04V64Geometry": [
+    "M04V64Budget",
+    "V57Boundary"
+  ],
+  "M05V70Attainment": [
+    "M05V70Rigidity",
+    "M05V70Rows",
+    "M04V62OddPartition"
+  ],
+  "M05V70Conservation": [
+    "M05V70Synthesis"
+  ],
+  "M05V70Geometry": [
+    "M05V70Topology"
+  ],
+  "M05V70Integrated": [
+    "M05V70Real",
+    "M05V70Attainment"
+  ],
+  "M05V70LP": [
+    "M05V70Local"
+  ],
+  "M05V70Local": [
+    "M04TopoRates"
+  ],
+  "M05V70Prune": [
+    "M05V70Topology"
+  ],
+  "M05V70Real": [
+    "M05V70Rigidity",
+    "M05V70Rows"
+  ],
+  "M05V70Residual": [
+    "M05V70Conservation"
+  ],
+  "M05V70Rigidity": [
+    "M05V70Conservation",
+    "M05V70Prune",
+    "M04TopoSmall"
+  ],
+  "M05V70Rows": [
+    "M05V70Geometry",
+    "M05V70LP"
+  ],
+  "M05V70Synthesis": [
+    "M05V70Geometry",
+    "M05V70LP"
+  ],
+  "M05V70Topology": [
+    "M05V70Local",
+    "M04TopoPrune"
+  ],
+  "M05V70Unique": [
+    "M05V70Integrated"
+  ],
+  "M05V71Balance": [],
+  "M05V71Bounds": [
+    "M05V71Criterion"
+  ],
+  "M05V71Criterion": [
+    "M05V71Rows",
+    "M05V71Balance"
+  ],
+  "M05V71Parity": [],
+  "M05V71Rows": [
+    "M05V71Parity"
+  ],
+  "M05V71Witness": [
+    "M05V71Bounds"
+  ],
+  "M05V72Core": [
+    "M04TopoPrune"
+  ],
+  "M05V72Face": [
+    "M04V63Local"
+  ],
+  "M05V72Obstruction": [
+    "M05V72TriangleBridge"
+  ],
+  "M05V72PointDegrees": [
+    "M05V72Face"
+  ],
+  "M05V72Rigidity": [
+    "M05V72Triangles",
+    "M05V72Face"
+  ],
+  "M05V72Separators": [
+    "M05V72Core",
+    "M04V64Geometry"
+  ],
+  "M05V72TriangleBridge": [
+    "M05V72Rigidity"
+  ],
+  "M05V72Triangles": [
+    "M05V72Separators",
+    "M04TopoSmall"
+  ],
+  "M06BridgeBudget": [
+    "M05V70Integrated",
+    "M05V72Core"
+  ],
+  "M06BridgeColumns": [
+    "M05V70Synthesis",
+    "M05V70Integrated",
+    "M05V72Core"
+  ],
+  "M06BridgeExtract": [
+    "M06BridgeColumns",
+    "M06BridgeBudget",
+    "M05V72PointDegrees",
+    "M05V72Rigidity"
+  ],
+  "M06BridgeFace": [
+    "M06BridgeExtract"
+  ],
+  "M06BridgeFull": [
+    "M06BridgeLiteral"
+  ],
+  "M06BridgeLiteral": [
+    "M06BridgeFace",
+    "M05V70Unique"
+  ],
+  "M06BridgeOutside": [
+    "M06BridgeSyndrome",
+    "M05V70Residual"
+  ],
+  "M06BridgePhysical": [
+    "M06BridgeSyndrome"
+  ],
+  "M06BridgeSyndrome": [
+    "M06BridgeFull"
+  ],
+  "M06CycleLabel": [
+    "M06V73Order"
+  ],
+  "M06CycleLabelShort": [
+    "M06CycleLabel"
+  ],
+  "M06V73Counting": [
+    "M06V73Optimal"
+  ],
+  "M06V73Cycles": [
+    "M06V73Counting"
+  ],
+  "M06V73Exits": [
+    "M06V73Local"
+  ],
+  "M06V73Intersections": [
+    "M05V72Core"
+  ],
+  "M06V73Local": [
+    "M06V73Triple"
+  ],
+  "M06V73Moments": [
+    "M06V73Intersections"
+  ],
+  "M06V73Optimal": [
+    "M06V73Exits",
+    "M05V72Obstruction"
+  ],
+  "M06V73Order": [
+    "M06V73Cycles",
+    "M06V73Moments"
+  ],
+  "M06V73Triple": [
+    "M06V73Intersections"
+  ],
+  "M06V74Crossing": [
+    "M06V74Maximal",
+    "M06V74Face"
+  ],
+  "M06V74Face": [
+    "M05V72Obstruction"
+  ],
+  "M06V74Maximal": [
+    "M06V73Intersections",
+    "M05V72Separators"
+  ],
+  "M06V74Rigidity": [
+    "M06V74ShortCycle"
+  ],
+  "M06V74ShortCycle": [
+    "M06V74Crossing"
+  ],
+  "M06V74Unit": [
+    "M06V74Face",
+    "M06V73Optimal"
+  ],
+  "M06V75Fibre": [
+    "M06V75Parity"
+  ],
+  "M06V75LocalRows": [
+    "M06V75Fibre",
+    "M06V77Balance"
+  ],
+  "M06V75LocalRowsEquilibrium": [
+    "M06V75LocalRows",
+    "M06V77Normalization",
+    "M06V77CyclePairs"
+  ],
+  "M06V75Parity": [
+    "M05V71Witness"
+  ],
+  "M06V76Branch": [
+    "M06V76Petersen"
+  ],
+  "M06V76Counting": [
+    "M06V76Dual"
+  ],
+  "M06V76Cover": [
+    "M06V76Network",
+    "M06V74Rigidity"
+  ],
+  "M06V76Cycles": [],
+  "M06V76Dual": [
+    "M06V76Rank"
+  ],
+  "M06V76Network": [
+    "M06V76Counting",
+    "M06V74ShortCycle"
+  ],
+  "M06V76NetworkAdj": [
+    "M06V76Network",
+    "M06V76Branch"
+  ],
+  "M06V76Petersen": [],
+  "M06V76Rank": [
+    "M06V76Cycles"
+  ],
+  "M06V76Square": [
+    "M06V77Anchor",
+    "M06V76Cycles",
+    "M06V74ShortCycle"
+  ],
+  "M06V76SquareFibre": [
+    "M06V76Square",
+    "M06V75LocalRowsEquilibrium",
+    "M04V58ClosedDiamond"
+  ],
+  "M06V76Theta": [
+    "M06V76Triple",
+    "M06V75LocalRowsEquilibrium"
+  ],
+  "M06V76Triple": [
+    "M06V76NetworkAdj"
+  ],
+  "M06V77Anchor": [
+    "M06V73Intersections",
+    "M05V72TriangleBridge"
+  ],
+  "M06V77Balance": [
+    "M06V77Maximal"
+  ],
+  "M06V77CyclePairs": [
+    "M06V77Balance"
+  ],
+  "M06V77Final": [
+    "M06V77NoTriple",
+    "M06V76Theta",
+    "M06V76SquareFibre",
+    "M06CycleLabelShort",
+    "M06BridgePhysical"
+  ],
+  "M06V77Maximal": [
+    "M06V77Anchor"
+  ],
+  "M06V77Moments": [
+    "M06V77Balance"
+  ],
+  "M06V77NoTriple": [
+    "M06V77Normalization",
+    "M06V77CyclePairs",
+    "M06V76Cover",
+    "M06V74Unit"
+  ],
+  "M06V77Normalization": [
+    "M06V77Moments",
+    "M06V74Face"
+  ],
+  "M06V77Statement": [
+    "M06V77Final"
+  ],
+  "M07V78Cut": [
+    "M05V72Separators",
+    "M06BridgeBudget"
+  ],
+  "M07V78Rational": [
+    "M07V78Cut"
+  ],
+  "M07V78Selectors": [
+    "M06BridgePhysical"
+  ],
+  "M07V80Main": [
+    "M07V78Selectors",
+    "M07V78Rational",
+    "M07V80RigidityFinal"
+  ],
+  "M07V80OrderCount": [
+    "M07V80OrderCuts"
+  ],
+  "M07V80OrderCuts": [
+    "M06V73Cycles",
+    "M05V72Separators"
+  ],
+  "M07V80OrderEar": [
+    "M07V80OrderReach"
+  ],
+  "M07V80OrderFinal": [
+    "M07V80OrderPath"
+  ],
+  "M07V80OrderInsert": [
+    "M07V80OrderEar",
+    "M07V80OrderCount"
+  ],
+  "M07V80OrderPath": [
+    "M07V80OrderInsert"
+  ],
+  "M07V80OrderReach": [
+    "M07V80OrderCuts"
+  ],
+  "M07V80Rigidity": [
+    "M06V77Statement"
+  ],
+  "M07V80RigidityCorollary": [
+    "M07V80RigidityFinal"
+  ],
+  "M07V80RigidityFinal": [
+    "M07V80RigidityOrder",
+    "M07V78Cut",
+    "M07V80OrderFinal"
+  ],
+  "M07V80RigidityOrder": [
+    "M07V80OrderCount",
+    "M07V80Rigidity"
+  ],
+  "M07V81TriangleBudget": [
+    "M07V81TriangleConnected",
+    "M05V70Topology"
+  ],
+  "M07V81TriangleConnected": [
+    "M07V81TriangleGraph",
+    "M05V72Core"
+  ],
+  "M07V81TriangleEmpty": [
+    "M07V81TrianglePrice",
+    "M05V70Attainment"
+  ],
+  "M07V81TriangleFaceFinal": [
+    "M07V81TriangleFaceProjection",
+    "M07V81TriangleTags",
+    "M07V81TriangleLP"
+  ],
+  "M07V81TriangleFaceObservation": [
+    "M07V81TriangleFaceUnique"
+  ],
+  "M07V81TriangleFaceProjection": [
+    "M07V81TriangleFaceRows",
+    "M07V81TriangleMass"
+  ],
+  "M07V81TriangleFaceRows": [
+    "M06BridgeFace",
+    "M07V81TriangleBudget"
+  ],
+  "M07V81TriangleFaceUnique": [
+    "M07V81TriangleFaceFinal"
+  ],
+  "M07V81TriangleGraph": [
+    "M07V81TriangleLocal",
+    "M05V70Synthesis"
+  ],
+  "M07V81TriangleLP": [
+    "M07V81TrianglePrice",
+    "M07V81TriangleConnected",
+    "M06BridgePhysical"
+  ],
+  "M07V81TriangleLocal": [
+    "M05V70Real"
+  ],
+  "M07V81TriangleMass": [
+    "M07V80Main",
+    "M07V80RigidityCorollary",
+    "M07V80OrderCuts"
+  ],
+  "M07V81TrianglePrice": [
+    "M07V81TriangleProject"
+  ],
+  "M07V81TriangleProject": [
+    "M07V81TriangleGraph",
+    "M06BridgeOutside"
+  ],
+  "M07V81TriangleTags": [
+    "M07V81TriangleEmpty",
+    "M07V81TriangleBudget"
+  ],
+  "M08V85Circuit": [
+    "M06BridgePhysical"
+  ],
+  "M08V87BipolarLabels": [
+    "M08V87GraphReadout",
+    "M08V87STOrder"
+  ],
+  "M08V87GraphReadout": [
+    "M08V87Literal",
+    "M08V88Graph"
+  ],
+  "M08V87Literal": [
+    "M08V87Tight"
+  ],
+  "M08V87Local": [
+    "M07V80OrderFinal"
+  ],
+  "M08V87MaskEncoding": [
+    "M08V87Tight"
+  ],
+  "M08V87Numbering": [
+    "M08V87MaskEncoding",
+    "M08V87BipolarLabels",
+    "M08V88BuildPartition"
+  ],
+  "M08V87PartitionFiber": [
+    "M08V87PartitionPrice",
+    "M08V87Literal"
+  ],
+  "M08V87PartitionPrice": [
+    "M08V87Tight",
+    "M08V87MaskEncoding"
+  ],
+  "M08V87Propagation": [
+    "M08V87Weighted"
+  ],
+  "M08V87STOrder": [
+    "M08V88Graph",
+    "M07V80OrderPath"
+  ],
+  "M08V87Singleton": [
+    "M08V87Numbering",
+    "M08V87PartitionFiber",
+    "M08V88BuildRead",
+    "M08V88ActualCube"
+  ],
+  "M08V87Tight": [
+    "M08V87Propagation"
+  ],
+  "M08V87Weighted": [
+    "M08V87Local"
+  ],
+  "M08V88ActualCube": [
+    "M08V87PartitionFiber",
+    "M08V88Directions",
+    "M08V88Closing"
+  ],
+  "M08V88BuildCover": [
+    "M08V88BuildPartition"
+  ],
+  "M08V88BuildLocal": [
+    "M08V88GraphOpen",
+    "M05V70Synthesis"
+  ],
+  "M08V88BuildMinimal": [
+    "M08V88BuildLocal"
+  ],
+  "M08V88BuildOpening": [
+    "M08V88BuildCover"
+  ],
+  "M08V88BuildPartition": [
+    "M08V88BuildMinimal",
+    "M08V88GraphCount"
+  ],
+  "M08V88BuildPrice": [
+    "M08V88BuildRead"
+  ],
+  "M08V88BuildRead": [
+    "M08V88BuildOpening"
+  ],
+  "M08V88BuildRows": [
+    "M08V88BuildOpening",
+    "M08V88LiteralRows"
+  ],
+  "M08V88BuildSelect": [
+    "M08V88BuildRead"
+  ],
+  "M08V88Closing": [
+    "M08V88Cube",
+    "M06BridgePhysical"
+  ],
+  "M08V88Cube": [
+    "M08V88Mixtures"
+  ],
+  "M08V88CubeNetwork": [
+    "M08V88ActualCube",
+    "M08V87Singleton"
+  ],
+  "M08V88Directions": [
+    "M08V88Cube"
+  ],
+  "M08V88Graph": [
+    "M07V80OrderReach"
+  ],
+  "M08V88GraphCount": [
+    "M08V88GraphOpen"
+  ],
+  "M08V88GraphOpen": [
+    "M08V88GraphSplit"
+  ],
+  "M08V88GraphSplit": [
+    "M08V88Graph"
+  ],
+  "M08V88LiteralRows": [
+    "M08V88Closing",
+    "M08V85Circuit"
+  ],
+  "M08V88Mixtures": [
+    "M07V81TriangleFaceObservation"
+  ],
+  "TIR2V106Data": [],
+  "TIR2V106MinimalRank": [
+    "TIR2V106Data"
+  ],
+  "TIR2V106OddRows": [
+    "TIR2V106Data"
+  ],
+  "TIR2V106Witness": [
+    "TIR2V106MinimalRank",
+    "TIR2V106OddRows"
+  ],
+  "TIR3AbstractPaletteCapacity": [
+    "TIR3GraphRedundancy",
+    "TIR3PaletteAccumulation",
+    "TIR3PaletteExploration"
+  ],
+  "TIR3ActiveIncidence": [
+    "AM13LiteralLP",
+    "TIR3TerminalMasks"
+  ],
+  "TIR3ActiveMass": [
+    "AM13Reindex"
+  ],
+  "TIR3ActivePhysicalGraph": [
+    "TIR3ZeroPriceGraph",
+    "TIR3ExactLocalPieces"
+  ],
+  "TIR3ActiveSTPaths": [
+    "M08V88Graph"
+  ],
+  "TIR3ActiveSideObstruction": [
+    "TIR3ActiveSTPaths"
+  ],
+  "TIR3ActiveSides": [
+    "TIR3CircuitRegionStart",
+    "TIR3ActiveSideObstruction",
+    "M08V88GraphSplit"
+  ],
+  "TIR3AdaptiveTranscript": [],
+  "TIR3AffineArticle": [
+    "TIR3RegionAffine",
+    "TIR3RegionRelabel"
+  ],
+  "TIR3ArticleDefinitions": [
+    "AM13Reindex"
+  ],
+  "TIR3ArticleMoments": [
+    "TIR3MomentPhysical",
+    "TIR3MasterClassification",
+    "TIR3MomentQueryCount"
+  ],
+  "TIR3ArticleRegional": [
+    "TIR3RegionCriterion",
+    "TIR3RegionalAllCuts"
+  ],
+  "TIR3AuxiliaryTightness": [
+    "AM13LiteralLP"
+  ],
+  "TIR3BalancedArticle": [
+    "TIR3BalancedHull"
+  ],
+  "TIR3BalancedHull": [
+    "TIR3MixtureTransfer",
+    "TIR3NonunitarySupport"
+  ],
+  "TIR3BinaryComponents": [
+    "TIR3BlockTrace"
+  ],
+  "TIR3BinaryRankBound": [],
+  "TIR3BlockBound": [
+    "TIR3BlockRows",
+    "TIR3ComponentEquivalence",
+    "TIR3ProductExtrema"
+  ],
+  "TIR3BlockConsequences": [
+    "TIR3BlockBound"
+  ],
+  "TIR3BlockLocalization": [],
+  "TIR3BlockProduct": [
+    "TIR3BlockTrace"
+  ],
+  "TIR3BlockRows": [
+    "TIR3FixedSupportLP",
+    "TIR3VertexDenominators"
+  ],
+  "TIR3BlockTrace": [
+    "TIR3BlockLocalization"
+  ],
+  "TIR3CP14Affine": [
+    "TIR3AffineArticle",
+    "TIR3BalancedArticle"
+  ],
+  "TIR3CP14ScanBudget": [
+    "V57Boundary"
+  ],
+  "TIR3CP14Traversal": [],
+  "TIR3CP14TraversalBridge": [
+    "TIR3CP14Traversal",
+    "TIR3CP14ScanBudget",
+    "M07V80OrderEar",
+    "M08V88BuildLocal"
+  ],
+  "TIR3CellActivation": [
+    "TIR3CellSelection"
+  ],
+  "TIR3CellOccurrence": [
+    "TIR3NumberingRoundtrip"
+  ],
+  "TIR3CellPaint": [
+    "TIR3CellOccurrence",
+    "TIR3ExactResidual",
+    "TIR3SplitFrame",
+    "TIR3SeparatorSides",
+    "AM13SplitTree"
+  ],
+  "TIR3CellSelection": [
+    "TIR3ActiveSides",
+    "AM13SplitTree"
+  ],
+  "TIR3CircuitRegionStart": [
+    "TIR3RemainingColumn",
+    "TIR3ActivePhysicalGraph"
+  ],
+  "TIR3ClassificationBase": [
+    "TIR3OriginalClosedRigidity",
+    "AM11V99Obstructions",
+    "TIR3RepeatedPairColour",
+    "AM13PhysicalLocalize",
+    "AM13ColourLocalize"
+  ],
+  "TIR3ClassificationBaseUnconditional": [
+    "TIR3OriginalClosedRigidity",
+    "AM11V99Obstructions",
+    "TIR3RepeatedPairColour",
+    "AM13PhysicalLocalize",
+    "AM13ColourLocalize"
+  ],
+  "TIR3ClosedColourRigidity": [
+    "TIR3PhysicalPortGraph",
+    "TIR3PaletteLocalBridge"
+  ],
+  "TIR3ComponentEquivalence": [
+    "TIR3BinaryComponents",
+    "TIR3FixedSupportLP"
+  ],
+  "TIR3ContractBiconn": [
+    "M08V88Graph"
+  ],
+  "TIR3Cramer": [
+    "TIR3Hadamard",
+    "TIR3ProductExtrema"
+  ],
+  "TIR3CutIndicators": [
+    "TIR3RemainderUniqueness"
+  ],
+  "TIR3CutMarginals": [
+    "TIR3MomentPhysical",
+    "TIR3RegionalExtend"
+  ],
+  "TIR3CutVertices": [
+    "TIR3CutIndicators"
+  ],
+  "TIR3DenominatorActiveRows": [],
+  "TIR3DiamondActive": [
+    "TIR3DiamondPhysicalLP"
+  ],
+  "TIR3DiamondArticle": [
+    "TIR3DiamondActive"
+  ],
+  "TIR3DiamondCatalogue": [
+    "TIR3DiamondCircuits"
+  ],
+  "TIR3DiamondCircuits": [
+    "TIR3DiamondSignatures",
+    "TIR3DiamondConnected"
+  ],
+  "TIR3DiamondConnected": [
+    "TIR3DiamondGraph"
+  ],
+  "TIR3DiamondGraph": [
+    "TIR3AffineArticle"
+  ],
+  "TIR3DiamondIteration": [
+    "TIR3DiamondArticle",
+    "TIR3K4Statement"
+  ],
+  "TIR3DiamondLPCore": [
+    "TIR3DiamondParity"
+  ],
+  "TIR3DiamondParity": [
+    "TIR3AffineArticle"
+  ],
+  "TIR3DiamondPhysicalLP": [
+    "TIR3DiamondCatalogue",
+    "TIR3DiamondLPCore"
+  ],
+  "TIR3DiamondSignatures": [
+    "TIR3DiamondGraph",
+    "TIR3DiamondParity"
+  ],
+  "TIR3DoubleCharge": [
+    "TIR3NetworkLocalChart"
+  ],
+  "TIR3DoubleMate": [
+    "TIR3DoubleCharge"
+  ],
+  "TIR3ExactLocalPieces": [
+    "TIR3DoubleMate"
+  ],
+  "TIR3ExactRegion": [
+    "TIR3RegionIdentify"
+  ],
+  "TIR3ExactResidual": [
+    "TIR3NumberingRoundtrip",
+    "TIR3RepeatedPairColour"
+  ],
+  "TIR3ExpandST": [
+    "TIR3GeneralST",
+    "TIR3ContractBiconn",
+    "M08V87STOrder"
+  ],
+  "TIR3ExplorationBudget": [
+    "TIR3ExplorationEdges"
+  ],
+  "TIR3ExplorationEdges": [
+    "TIR3RootedExploration"
+  ],
+  "TIR3ExteriorRead": [
+    "TIR3RegionIdentify"
+  ],
+  "TIR3FixedSupportLP": [
+    "TIR3BlockProduct"
+  ],
+  "TIR3GeneralST": [
+    "M08V88Graph"
+  ],
+  "TIR3GlobalTightness": [
+    "TIR3NonseparatorConnected",
+    "TIR3MinorityAdvance",
+    "TIR3OpeningTransport"
+  ],
+  "TIR3GraphRedundancy": [
+    "TIR3ExplorationBudget",
+    "TIR3PaletteRedundancy"
+  ],
+  "TIR3Hadamard": [],
+  "TIR3IncidenceReduced": [
+    "TIR3PhysicalTightness",
+    "AM11V98MetricBridge"
+  ],
+  "TIR3K4Arithmetic": [
+    "TIR2V106Witness"
+  ],
+  "TIR3K4FullLP": [
+    "TIR3K4Geometry",
+    "TIR3K4Arithmetic",
+    "AM13Reindex"
+  ],
+  "TIR3K4Geometry": [
+    "M08V85Circuit",
+    "TIR2V106Data",
+    "TIR3K4Pairs"
+  ],
+  "TIR3K4Pairs": [],
+  "TIR3K4Statement": [
+    "TIR3K4FullLP"
+  ],
+  "TIR3LiteralBlockSupport": [
+    "TIR3ComponentEquivalence",
+    "TIR3DiamondArticle",
+    "TIR3BinaryRankBound"
+  ],
+  "TIR3LocalAllowed": [
+    "TIR3LocalMassBridge"
+  ],
+  "TIR3LocalMass": [
+    "M08V87MaskEncoding"
+  ],
+  "TIR3LocalMassBridge": [
+    "TIR3LocalMass",
+    "TIR3ActiveMass"
+  ],
+  "TIR3LocalRegionWeights": [
+    "TIR3NetworkLocalChart"
+  ],
+  "TIR3LocalSeparatorColours": [
+    "AM13Colour"
+  ],
+  "TIR3LocalSupport": [
+    "TIR3LocalMassBridge"
+  ],
+  "TIR3MasterClassification": [
+    "AM13SelectedFamily",
+    "TIR3MasterEquality",
+    "TIR3MasterRestriction",
+    "TIR3ClassificationBaseUnconditional",
+    "TIR3OriginalResiduals",
+    "TIR3OriginalClosedRigidity",
+    "TIR3ExactResidual",
+    "TIR3SplitFrame",
+    "TIR3SeparatorSides",
+    "AM13PhysicalLocalize",
+    "AM13ColourLocalize"
+  ],
+  "TIR3MasterEquality": [
+    "AM13SelectedFamily",
+    "TIR3ClassificationBase",
+    "TIR3OriginalResiduals",
+    "TIR3OriginalClosedRigidity",
+    "TIR3ExactResidual",
+    "TIR3SplitFrame",
+    "TIR3SeparatorSides",
+    "AM13PhysicalLocalize",
+    "AM13ColourLocalize"
+  ],
+  "TIR3MasterLayers": [
+    "TIR3MasterClassification"
+  ],
+  "TIR3MasterRestriction": [
+    "AM13SelectedFamily",
+    "TIR3OriginalResiduals",
+    "TIR3OriginalClosedRigidity",
+    "TIR3CellPaint",
+    "TIR3ExactResidual",
+    "TIR3SplitFrame",
+    "TIR3SeparatorSides",
+    "AM13PhysicalLocalize",
+    "AM13ColourLocalize"
+  ],
+  "TIR3MinorityAdvance": [
+    "TIR3ExpandST",
+    "AM13SelectedFamily",
+    "M08V87BipolarLabels"
+  ],
+  "TIR3MixedTreeProjection": [
+    "TIR3SeparatorByTree",
+    "TIR3PaletteIncidenceGraph"
+  ],
+  "TIR3MixtureAlgebra": [
+    "TIR3CutIndicators"
+  ],
+  "TIR3MixtureTransfer": [
+    "TIR3MixtureAlgebra"
+  ],
+  "TIR3MixtureUnitaryColumns": [
+    "TIR3PartitionCut",
+    "TIR3TreeMixtureReadout"
+  ],
+  "TIR3MomentBoundedProtocol": [
+    "TIR3MomentQueryCount"
+  ],
+  "TIR3MomentCylinderSpectrum": [
+    "TIR3MomentExpansion"
+  ],
+  "TIR3MomentDiagonal": [
+    "CP05Walsh"
+  ],
+  "TIR3MomentDimension": [
+    "TIR3MomentRecover"
+  ],
+  "TIR3MomentExpansion": [
+    "TIR3MomentDiagonal"
+  ],
+  "TIR3MomentPhysical": [
+    "TIR3MomentRecover"
+  ],
+  "TIR3MomentQueryCount": [
+    "TIR3MomentDimension",
+    "TIR3AdaptiveTranscript"
+  ],
+  "TIR3MomentRecover": [
+    "TIR3MomentSupport"
+  ],
+  "TIR3MomentStirling": [
+    "TIR3MomentSupport",
+    "TIR3StirlingNormalized"
+  ],
+  "TIR3MomentSupport": [
+    "TIR3MomentCylinderSpectrum"
+  ],
+  "TIR3NetworkLocalChart": [
+    "TIR3LocalSupport",
+    "TIR3GlobalTightness"
+  ],
+  "TIR3NonseparatorConnected": [
+    "M08V88Graph"
+  ],
+  "TIR3NonunitaryMasks": [
+    "TIR3PhysicalTreeMixture"
+  ],
+  "TIR3NonunitarySupport": [
+    "TIR3CutIndicators"
+  ],
+  "TIR3NumberingRoundtrip": [
+    "TIR3PhysicalPortGraph",
+    "AM13SplitOptimum"
+  ],
+  "TIR3OpeningBlocks": [
+    "TIR3LiteralBlockSupport"
+  ],
+  "TIR3OpeningColour": [
+    "TIR3TricolourGraph"
+  ],
+  "TIR3OpeningTransport": [
+    "TIR3IncidenceReduced",
+    "TIR3LocalAllowed"
+  ],
+  "TIR3OriginalClosedRigidity": [
+    "TIR3ClosedColourRigidity",
+    "AM13PhysicalLocalize",
+    "AM11V99Localize",
+    "M05V70Attainment"
+  ],
+  "TIR3OriginalOptimumPairs": [
+    "TIR3PhysicalPalettePairs",
+    "AM13PhysicalLocalize",
+    "AM13ColourLocalize"
+  ],
+  "TIR3OriginalPairSeparator": [
+    "TIR3OriginalOptimumPairs",
+    "TIR3RepeatedPairColour",
+    "AM13PhysicalLocalize",
+    "AM13ColourLocalize"
+  ],
+  "TIR3OriginalResiduals": [
+    "TIR3OriginalOptimumPairs",
+    "TIR3ExactResidual",
+    "TIR3SplitFrame",
+    "TIR3SeparatorSides",
+    "AM13PhysicalLocalize",
+    "AM13ColourLocalize"
+  ],
+  "TIR3PairPortLocal": [
+    "TIR3TricolourCapacity",
+    "TIR3LocalSeparatorColours"
+  ],
+  "TIR3PaletteAccumulation": [],
+  "TIR3PaletteConnectivity": [
+    "TIR3PhysicalPalettePaths"
+  ],
+  "TIR3PaletteExploration": [
+    "TIR3PaletteRedundancy"
+  ],
+  "TIR3PaletteIncidenceGraph": [],
+  "TIR3PaletteLocalBridge": [
+    "TIR3RootedExploration",
+    "AM13Colour"
+  ],
+  "TIR3PaletteNoSingleton": [
+    "TIR3PaletteIncidenceGraph"
+  ],
+  "TIR3PalettePairs": [
+    "TIR3PaletteNoSingleton"
+  ],
+  "TIR3PalettePathProjection": [],
+  "TIR3PaletteRedundancy": [],
+  "TIR3ParityExample": [
+    "TIR3MomentQueryCount"
+  ],
+  "TIR3PartitionCut": [
+    "TIR3RegionBoundary",
+    "TIR3TreeMixtureReadout"
+  ],
+  "TIR3PathGeometry": [
+    "TIR3TreeRegionGeometry"
+  ],
+  "TIR3PhysicalColours": [
+    "AM13Colour",
+    "CP07V99CoverLift",
+    "CP07V99Boundary",
+    "M05V70Conservation"
+  ],
+  "TIR3PhysicalPairSeparation": [
+    "TIR3MixedTreeProjection",
+    "TIR3PairPortLocal",
+    "TIR3PhysicalPalettePairs",
+    "M07V80OrderPath"
+  ],
+  "TIR3PhysicalPalettePairs": [
+    "TIR3PaletteConnectivity",
+    "TIR3TricolourCapacity",
+    "TIR3OpeningColour",
+    "TIR3PalettePairs"
+  ],
+  "TIR3PhysicalPalettePaths": [
+    "TIR3PalettePathProjection",
+    "TIR3PhysicalPortGraph"
+  ],
+  "TIR3PhysicalPortGraph": [
+    "TIR3PhysicalColours",
+    "TIR3PaletteLocalBridge",
+    "AM13CompressionCatalogue"
+  ],
+  "TIR3PhysicalRegion": [
+    "TIR3RegionConnectivity"
+  ],
+  "TIR3PhysicalRegionWeights": [
+    "TIR3RegionFamily"
+  ],
+  "TIR3PhysicalTightness": [
+    "TIR3ActiveMass",
+    "TIR3AuxiliaryTightness"
+  ],
+  "TIR3PhysicalTreeMixture": [
+    "TIR3PhysicalRegionWeights",
+    "TIR3RegionMixtureNormalize",
+    "TIR3MixtureUnitaryColumns"
+  ],
+  "TIR3ProductExtrema": [],
+  "TIR3RegionAffine": [
+    "TIR3RegionRestrictionQ"
+  ],
+  "TIR3RegionBoundary": [
+    "TIR3RegionRestriction"
+  ],
+  "TIR3RegionConnectivity": [
+    "TIR3CellActivation"
+  ],
+  "TIR3RegionCriterion": [
+    "TIR3ArticleMoments",
+    "TIR3RegionBoundary"
+  ],
+  "TIR3RegionDimension": [
+    "TIR3BalancedArticle"
+  ],
+  "TIR3RegionFamily": [
+    "TIR3RegionWeightBinding"
+  ],
+  "TIR3RegionIdentify": [
+    "TIR3RegionReadout"
+  ],
+  "TIR3RegionMixtureNormalize": [
+    "TIR3TreeMixtureReadout"
+  ],
+  "TIR3RegionPartBinding": [
+    "TIR3ArticleRegional",
+    "AM13Geometry"
+  ],
+  "TIR3RegionProjection": [
+    "TIR3TreeRegionGeometry",
+    "TIR3RegionRealize"
+  ],
+  "TIR3RegionReadout": [
+    "TIR3PhysicalRegion",
+    "TIR3UnitPorts"
+  ],
+  "TIR3RegionRealize": [
+    "TIR3RegionBoundary",
+    "TIR3ExactRegion"
+  ],
+  "TIR3RegionRelabel": [
+    "TIR3PathGeometry",
+    "TIR3StarGeometry"
+  ],
+  "TIR3RegionRestriction": [
+    "TIR3RegionIdentify",
+    "TIR3NumberingRoundtrip",
+    "AM11V98Restricted"
+  ],
+  "TIR3RegionRestrictionQ": [
+    "TIR3RegionProjection"
+  ],
+  "TIR3RegionWeightBinding": [
+    "TIR3ExteriorRead",
+    "TIR3ExactRegion",
+    "TIR3LocalRegionWeights"
+  ],
+  "TIR3RegionWeightsArticle": [
+    "TIR3AffineArticle",
+    "TIR3CutVertices"
+  ],
+  "TIR3RegionalAllCuts": [
+    "TIR3RegionalProjection"
+  ],
+  "TIR3RegionalExtend": [
+    "TIR3AdaptiveTranscript"
+  ],
+  "TIR3RegionalProjection": [
+    "TIR3RegionalRange"
+  ],
+  "TIR3RegionalRange": [
+    "TIR3RegionalExtend"
+  ],
+  "TIR3RemainderUniqueness": [
+    "TIR3NonunitaryMasks"
+  ],
+  "TIR3RemainingColumn": [
+    "TIR3ExactLocalPieces"
+  ],
+  "TIR3RepeatedPairColour": [
+    "TIR3PhysicalPairSeparation"
+  ],
+  "TIR3RootedExploration": [],
+  "TIR3Section103": [
+    "TIR3OpeningBlocks",
+    "TIR3BlockBound"
+  ],
+  "TIR3SeparatorByTree": [],
+  "TIR3SeparatorSides": [
+    "TIR3RepeatedPairColour",
+    "TIR3NumberingRoundtrip"
+  ],
+  "TIR3SmallPaletteComponents": [
+    "TIR3RootedExploration"
+  ],
+  "TIR3SplitFrame": [
+    "TIR3NumberingRoundtrip",
+    "TIR3OriginalPairSeparator"
+  ],
+  "TIR3StarGeometry": [
+    "TIR3TreeRegionGeometry"
+  ],
+  "TIR3StirlingNormalized": [
+    "TIR3StirlingRegroup"
+  ],
+  "TIR3StirlingRegroup": [],
+  "TIR3TerminalMasks": [],
+  "TIR3TreeConvexCover": [
+    "TIR3TreePartitionExtract"
+  ],
+  "TIR3TreeMixtureReadout": [
+    "TIR3TreeConvexCover"
+  ],
+  "TIR3TreePartitionExtract": [
+    "TIR3RegionFamily"
+  ],
+  "TIR3TreeRegionGeometry": [
+    "TIR3RegionDimension"
+  ],
+  "TIR3TricolourCapacity": [
+    "TIR3TricolourGraph",
+    "TIR3SmallPaletteComponents"
+  ],
+  "TIR3TricolourGraph": [
+    "TIR3PhysicalPortGraph",
+    "TIR3AbstractPaletteCapacity"
+  ],
+  "TIR3UnitPorts": [
+    "TIR3ActiveSides"
+  ],
+  "TIR3VertexDenominators": [
+    "TIR3Cramer",
+    "TIR3DenominatorActiveRows"
+  ],
+  "TIR3ZeroPriceGraph": [
+    "TIR3ActiveSTPaths",
+    "M08V87Tight"
+  ],
+  "V57Boundary": [
+    "V57Ports"
+  ],
+  "V57Catalogue": [
+    "V57FlagGeometry",
+    "V57Triangles",
+    "V57Diamond",
+    "V57Price"
+  ],
+  "V57Diamond": [
+    "V57Boundary"
+  ],
+  "V57FlagGeometry": [
+    "V57Boundary"
+  ],
+  "V57Ports": [],
+  "V57Price": [],
+  "V57Triangles": [
+    "V57Ports"
+  ],
+  "WB03BoundaryFibres": [
+    "WB03Positions",
+    "CP07V99Triples"
+  ],
+  "WB03BoundaryOrder": [
+    "WB03EdgeRead",
+    "WB03BoundaryFibres"
+  ],
+  "WB03Catalogue": [
+    "WB03WordRead",
+    "WB03Slots"
+  ],
+  "WB03EdgeRead": [
+    "WB03KernelBits"
+  ],
+  "WB03Incidence": [
+    "WB03InnerOrder",
+    "WB03BoundaryOrder"
+  ],
+  "WB03InnerFibres": [
+    "WB03Positions",
+    "CP07V99InternalEncoding"
+  ],
+  "WB03InnerOrder": [
+    "WB03InnerFibres",
+    "WB03KernelBits"
+  ],
+  "WB03KernelBits": [
+    "CP07V99ConnectivityEncoding",
+    "CP07V99GraphEncoding"
+  ],
+  "WB03KernelRows": [
+    "WB03KernelBits",
+    "WB03PortCoordinates"
+  ],
+  "WB03PhysicalCatalogue": [
+    "WB03PhysicalFlags"
+  ],
+  "WB03PhysicalFlags": [
+    "WB03RowOrder"
+  ],
+  "WB03PhysicalMinimal": [
+    "WB03PhysicalCatalogue"
+  ],
+  "WB03PhysicalPack": [
+    "WB03PhysicalMinimal",
+    "CP07V99PackEncoding"
+  ],
+  "WB03PortCoordinates": [
+    "CP07V99LocalEncoding"
+  ],
+  "WB03Positions": [
+    "CP07V99Finite"
+  ],
+  "WB03RowOrder": [
+    "WB03Incidence",
+    "WB03Catalogue"
+  ],
+  "WB03SinglePartition": [
+    "CP07V99Singleton",
+    "M06BridgeSyndrome"
+  ],
+  "WB03Slots": [
+    "CP07V99LocalEncoding",
+    "CP07V99SlotBits",
+    "CP07V99CoverLift"
+  ],
+  "WB03WordRead": [
+    "WB03KernelRows",
+    "CP07V99SlotBits"
+  ],
+  "Walsh": [],
+  "TIR3CP14TraversalBudget": [
+    "TIR3CP14TraversalBridge",
+    "TIR3CP14ScanBudget"
+  ]
+}

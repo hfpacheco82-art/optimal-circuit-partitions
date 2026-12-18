@@ -1,0 +1,93 @@
+import TIR3RegionIdentify
+
+open scoped BigOperators
+open TIR2.V57.Geometry TIR2.Amigo04.Topology TIR2.Amigo05.V70 M06.Bridge
+open TIR2.V87 TIR2.V87.AM13 TIR2.V87.NetworkOpening
+open TIR2.CP07.V99.AM11 TIR3.ActiveMass TIR3.IncidenceReduced TIR3.DoubleCharge
+open TIR2.V88.Separators TIR2.V80 TIR2.AM13.Tree TIR3.ActivePhysicalGraph TIR3.ActiveSides
+
+namespace TIR3.ExactRegion
+variable {V E I J : Type*} [Fintype V] [DecidableEq V] [Fintype E] [DecidableEq E]
+  [Fintype I] {G : Network V E}
+set_option linter.unusedSectionVars false
+set_option maxHeartbeats 1400000
+open TIR3.RegionConnectivity TIR3.CellSelection TIR3.CellActivation
+
+theorem unique_connected_region [Fintype J] [DecidableEq J] (L : Labelling G) (C : I → Finset (V × Fin 4)) (z : I → ℝ)
+    (q : E) (s t : V) (st : s ≠ t)
+    (hq : G.ends q = {s,t}) (bc : Biconn (Adjacent G))
+    (hne : ∀ i, (C i).Nonempty)
+    (hopen : ∀ i f, ∑ p ∈ C i, openSig L q p f = 0)
+    (hbal : ∀ i, (∑ p ∈ C i, halfSig L s q p) = ∑ p ∈ C i, halfSig L t q p)
+    (hz : ∀ i, 0 ≤ z i)
+    (hcov : ∀ p : V × Fin 4, ∑ i, z i * (if p ∈ C i then 1 else 0) = 1)
+    (hodd : ∀ v j, 1 ≤ ∑ i, z i * (if Odd ((row v j) ∩ C i).card then 1 else 0))
+    (htight : mass L C z s q = 1)
+    (opt : (∑ i, z i) = (Fintype.card V : ℝ) + 1)
+    (M : SplitSpec (I := J) (Adjacent G)) (S : SideLabels M)
+    (complete : ∀ (u v : V) (f : E), G.ends f = {u,v} → f ≠ q → SplitEdge (Adjacent G) u v →
+      ∃ j, Endpoint M j u)
+    (ho : ∀ i, ¬ Ends (M := M) s t i)
+    (i : I) (hi : 0 < z i) (one : ∀ u, (atVertex (C i) u).card ≤ 1)
+    (conn : ∀ d, Conn (A L (C i)) (fun x => (atVertex (C i) x).Nonempty ∧ x ≠ d)) :
+    ∃! R : Cells S → Prop, (∃ c, R c) ∧ Conn (cellGraph S).Adj R ∧
+      toPointSet (TIR3.RegionReadout.regionMask M S L R) = C i := by
+  classical
+  have closed := TIR3.OpeningTransport.close_column L q s t st hq (C i) (hopen i) (hbal i)
+  have tight := TIR3.GlobalTightness.all_noneligible_tight L C z q s t st hq bc hne hopen
+    hbal hz hcov hodd htight opt
+  obtain ⟨ell,_,_,_,_⟩ := exists_bipolar_open_full st hq bc
+  have cub := cubic_numbering (numbering ell)
+  have ends (u : V) (f : E) (hf : f ∈ ports G u) : ∃ v, u ≠ v ∧ G.ends f = {u,v} := by
+    obtain ⟨j,hj⟩ := (ell.edge u).surjective ⟨f,hf⟩
+    have H := TIR3.NetworkLocalChart.port_ends ell u j
+    rw [show (ell.edge u j).val = f from congrArg Subtype.val hj] at H
+    exact H
+  have mkA (u v : V) (g : E) (uv : u ≠ v) (he : G.ends g = {u,v})
+      (hsup : (atVertex (C i) u).Nonempty)
+      (hsides : ∀ f ∈ ports G u, f ≠ g → mass L C z u f = 1) :
+      A L (C i) u v := by
+    have p : g ∈ ports G u := (mem_ports G u g).mpr (by simp [he])
+    have ha := activate_last_port L C z q s t st hq bc hne hopen hbal hz hcov hodd htight opt
+      i hi u g p hsup (one u) hsides
+    exact ⟨g,uv,he,ha,(same_activity L (C i) g u v uv he closed).symm.trans ha⟩
+  have star (u : V) (unmatched : ∀ i, ¬ Endpoint M i u) (hsup : (atVertex (C i) u).Nonempty)
+      (v : V) (huv : Adjacent G u v) : A L (C i) u v := by
+    obtain ⟨uv,g,he⟩ := huv
+    apply mkA u v g uv he hsup
+    intro f hf _
+    obtain ⟨w,_,hw⟩ := ends u f hf
+    apply tight f u w hw
+    by_cases fq : f = q
+    · exact .inl fq
+    · exact .inr (fun sep => (complete u w f hw fq sep).elim (fun j hj => unmatched j hj))
+  have pair (j : J) (u v : V) (hEnds : Ends (M := M) u v j)
+      (hsup : (atVertex (C i) u).Nonempty) : A L (C i) u v := by
+    have hSep : SplitEdge (Adjacent G) u v := by
+      rcases hEnds with ⟨rfl,rfl⟩|⟨rfl,rfl⟩
+      · exact M.edge j
+      · exact TIR3.NonseparatorConnected.split_symm (Adjacent G) (netSym (G := G)) (M.edge j)
+    obtain ⟨uv,g,he⟩ := hSep.1
+    apply mkA u v g uv he hsup
+    intro f hf fg
+    obtain ⟨w,_,hw⟩ := ends u f hf
+    apply tight f u w hw
+    right
+    intro hW
+    have eqw := split_edge_matching (Adjacent G) (netSym (G := G)) (netIrr (G := G)) cub bc hSep hW
+    exact fg (G.simple (hw.trans (eqw ▸ he).symm))
+  let R := region M S L (C i)
+  have read := TIR3.RegionReadout.flag_readout M S L (C i) closed bc one conn star pair
+    (physical_whole_cell L C z q s t st hq bc hne hopen hbal hz hcov hodd
+      htight opt M S complete ho i hi one conn)
+  have readout : toPointSet (TIR3.RegionReadout.regionMask M S L R) = C i :=
+    TIR3.RegionReadout.mask_eq_from_flags M S L (C i) R one read
+  have H := TIR3.PhysicalRegion.selected_region L C z q s t st hq bc hne hopen hbal hz hcov hodd
+    htight opt M S complete ho i hi one conn
+  refine ⟨R,⟨H.1,H.2.1,readout⟩,?_⟩
+  intro T hT
+  exact TIR3.RegionIdentify.regionPoints_injective M S L cub (hT.2.2.trans readout.symm)
+
+end TIR3.ExactRegion
+
+#print axioms TIR3.ExactRegion.unique_connected_region
